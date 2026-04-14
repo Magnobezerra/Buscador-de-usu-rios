@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 8px;
+  border: none;
+  margin: 20px;
+  outline: none;
+}
+
+#container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+#container div {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#container div:hover {
+  background: #334155;
+  transform: translateY(-5px);
+}
